@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Najwa Fadilah — Informatics student portfolio." />
+  <title>Portofolio | Najwa Fadilah</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+
+<!-- GSAP LIBRARY -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/gsap.min.js" defer></script>
+
+<!-- GSAP SCROLLTRIGGER -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.1/ScrollTrigger.min.js" defer></script>
+
+<!-- MAIN JAVASCRIPT -->
+<script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <!-- Animated Background -->
+  <div class="animated-background">
+    <div class="gradient-blob blob-one"></div>
+    <div class="gradient-blob blob-two"></div>
+    <div class="gradient-blob blob-three"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#home">Portofolio</a>
+
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+      <div class="nav-links" id="navLinks">
+        <a class="active" href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#tools">Tools & Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">Available for Internship & Projects</div>
+
+        <h1 class="hero-title">
+          <span class="greeting">Hello, I’m</span>
+          <span class="name">Najwa Fadilah</span>
+        </h1>
+
+        <p class="intro">
+          An Informatics student with a strong interest in digital innovation,
+          creative design, and emerging technologies. Passionate about combining
+          creativity and technology to develop engaging visual experiences,
+          solve problems, and create meaningful digital solutions.
+        </p>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="#projects">Explore My Work&nbsp; ↗</a>
+          <a class="btn btn-outline" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+
+      <div class="hero-portrait">
+        <div class="portrait-glass">
+          <img src="./assets/profile.jpeg" alt="Najwa Fadilah">
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#about">
+        SCROLL TO EXPLORE<span>⌄</span>
+      </a>
+    </section>
+
+  
+<!-- ABOUT -->
+<section class="content-section about" id="about">
+
+  <div class="section-inner about-layout">
+
+    <!-- INTRODUCTION -->
+    <div class="about-copy">
+      <div class="section-kicker">01 / ABOUT ME</div>
+
+      <h2>A little introduction.</h2>
+
+      <p class="about-description">
+        I’m Najwa Fadilah, an Informatics student at UPN Veteran
+        Jakarta with a strong interest in digital innovation,
+        creative design, and web development.
+
+        I enjoy exploring new technologies, turning ideas into
+        simple and useful digital solutions, and creating visually
+        engaging designs. I also like collaborating with others,
+        learning new tools, and continuously improving my skills
+        through hands-on projects and real experiences.
+      </p>
+
+      <!-- SKILL BUBBLES -->
+      <div class="about-skills">
+        <span>Problem Solving</span>
+        <span>Digital Innovation</span>
+        <span>Creative Design</span>
+        <span>Teamwork</span>
+      </div>
+    </div>
+
+    <!-- 3D ID CARD -->
+    <div class="about-id-stage">
+
+      <div class="id-lanyard"></div>
+
+      <div class="id-card" id="aboutIdCard">
+
+        <!-- FRONT SIDE -->
+        <div class="id-card-face id-card-front">
+
+          <div class="id-card-top">
+            <span>✦</span>
+          </div>
+
+        <div class="id-photo-frame">
+          <img
+            src="./assets/profile-about.jpeg"
+            alt="Najwa Fadilah"
+          >
+        </div>
+          <div class="id-card-bottom">
+            <span class="id-card-line"></span>
+            <span class="id-card-dot"></span>
+            <span class="id-card-line short"></span>
+          </div>
+
+        </div>
+
+        <!-- BACK SIDE -->
+        <div class="id-card-face id-card-back">
+
+          <div class="id-back-decoration">
+            <span>✦</span>
+            <span>✧</span>
+            <span>✦</span>
+          </div>
+
+          <div class="id-back-content">
+            <div class="id-back-icon">N</div>
+            <span>CREATIVE MIND</span>
+            <h3>Ideas into<br>Experiences.</h3>
+            <p>
+              Creativity, technology, and continuous learning.
+            </p>
+          </div>
+
+          <div class="id-back-footer">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    
+    <!-- TOOLS & SKILLS -->
+     <section class="content-section" id="tools">
+    <div class="section-inner">
+
+    <div class="section-kicker">02 / TECH STACK</div>
+    <h2>Tools & Technologies.</h2>
+    <p class="section-lead">
+      The tools and technologies I use to create, develop, and innovate.
+    </p>
+
+    <div class="tech-stack-grid">
+
+      <!-- DESIGN -->
+      <div class="tech-category">
+        <h3>01 / Design</h3>
+        <div class="tech-items">
+          <button class="tech-item" type="button">
+            <img src="assets\figma app.jpg" alt="Figma">
+            <span>Figma</span>
+          </button>
+
+          <button class="tech-item" type="button">
+            <img src="assets\canva app.jpg" alt="Canva">
+            <span>Canva</span>
+          </button>
+        </div>
+      </div>
+
+       <!-- NETWORK & CYBERSECURITY -->
+      <div class="tech-category">
+        <h3>02 / Network & Cybersecurity</h3>
+
+        <div class="tech-items">
+
+          <button class="tech-item" type="button">
+            <img src="assets\cisco logo.jpg" alt="Cisco Packet Tracer">
+            <span>Cisco Packet Tracer</span>
+          </button>
+
+          <button class="tech-item" type="button">
+            <img src="assets\Wireshark_icon_new.png" alt="Wireshark">
+            <span>Wireshark</span>
+          </button>
+
+          <button class="tech-item" type="button">
+            <img src="assets\Wazuh.jpg" alt="Wazuh">
+            <span>Wazuh</span>
+          </button>
+
+        </div>
+      </div>
+
+      <!-- DATABASE -->
+      <div class="tech-category">
+        <h3>03 / Database</h3>
+        <div class="tech-items">
+          <button class="tech-item" type="button">
+            <img src="assets\PostGreSQL.jpg" alt="PostgreSQL">
+            <span>PostgreSQL</span>
+          </button>
+
+          <button class="tech-item" type="button">
+            <img src="assets\XAMPP logo.jpg" alt="XAMPP">
+            <span>XAMPP</span>
+          </button>
+
+          <button class="tech-item" type="button">
+            <img src="assets\mysql logo.jpg" alt="MySQL">
+            <span>MySQL</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- PROGRAMMING & WEB -->
+      <div class="tech-category programming-category">
+        <h3>04 / Programming & Web Technologies</h3>
+        <div class="tech-items">
+          <button class="tech-item" type="button">
+            <img src="assets\Python logo.jpg" alt="Python">
+            <span>Python</span>
+          </button>
+
+          <button class="tech-item" type="button">
+            <img src="assets\java, logo, logos icon.jpg" alt="Java">
+            <span>Java</span>
+          </button>
+
+          <button class="tech-item" type="button">
+            <img src="assets\JS logo.jpg" alt="JavaScript">
+            <span>JavaScript</span>
+          </button>
+
+          <button class="tech-item" type="button">
+            <img src="assets\HTML logo.jpg" alt="HTML">
+            <span>HTML</span>
+          </button>
+
+          <button class="tech-item" type="button">
+            <img src="assets\CSS logo.jpg" alt="CSS">
+            <span>CSS</span>
+          </button>
+
+          <button class="tech-item" type="button">
+            <img src="assets\Node_js Logo PNG Vector (SVG) Free Download.jpg" alt="Node.js">
+            <span>Node.js</span>
+          </button>
+
+          <button class="tech-item" type="button">
+            <img src="assets\Tailwind Labs.jpg" alt="Tailwind CSS">
+            <span>Tailwind CSS</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- DEVELOPMENT TOOLS -->
+      <div class="tech-category development-category">
+        <h3>05 / Development Tools</h3>
+        <div class="tech-items">
+          <button class="tech-item" type="button">
+            <img src="assets\Visual Studio Code.jpg" alt="Visual Studio Code">
+            <span>Visual Studio Code</span>
+          </button>
+
+          <button class="tech-item" type="button">
+            <img src="assets\Firebase _ Googles Mobile and Web App Development Platform.jpg" alt="Android Studio">
+            <span>Android Studio</span>
+          </button>
+
+          <button class="tech-item" type="button">
+            <img src="assets\How to use Secrets in Google Colab.jpg" alt="Google Colab">
+            <span>Google Colab</span>
+          </button>
+
+          <button class="tech-item" type="button">
+            <img src="assets\Github Logo PNG Vector (SVG) Free Download.jpg" alt="GitHub">
+            <span>GitHub</span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- PROJECTS -->
+<section class="content-section" id="projects">
+  <div class="section-inner">
+    <div class="section-kicker">03 / SELECTED WORK</div>
+    <h2>Projects &amp; creations.</h2>
+
+    <div class="project-grid">
+
+      <!-- PROJECT 1 -->
+      <article class="project-card" onclick="toggleProjectCard(this)">
+        <img src="./assets/project1.jpg"
+             alt="Academic Document Archive">
+
+        <div class="project-overlay">
+          <span>CYBER SECURITY / WEB DEVELOPMENT</span>
+          <h3>Academic Document Archive</h3>
+          <p>
+            A web-based academic document archiving system
+            integrated with digital signatures to maintain
+            document authenticity and security.
+          </p>
+          <button onclick="event.stopPropagation(); openProject(0)">
+            Details <span>→</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- PROJECT 2 -->
+      <article class="project-card" onclick="toggleProjectCard(this)">
+        <img src="./assets\WebSistemBank.jpg"
+             alt="Bank Credit Approval System">
+
+        <div class="project-overlay">
+          <span>WEB DEVELOPMENT / DECISION SUPPORT SYSTEM</span>
+          <h3>Bank Credit Approval System</h3>
+          <p>
+            A decision support system designed to assess
+            customer credit eligibility using Fuzzy Mamdani logic.
+          </p>
+          <button onclick="event.stopPropagation(); openProject(1)">
+            Details <span>→</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- PROJECT 3 -->
+      <article class="project-card" onclick="toggleProjectCard(this)">
+        <img src="assets\PaperRetrieval.jpg" alt="Academic Paper Retrieval System">
+
+        <div class="project-overlay">
+          <span>NFORMATION RETRIEVAL/WEB DEVELOPMENT</span>
+          <h3>Academic Paper Retrieval System</h3>
+          <p>
+            A web-based academic paper retrieval system that helps users search research articles using Boolean Retrieval and Vector Space Model (VSM), with keyword matching and similarity-based ranking.
+          </p>
+          <button onclick="event.stopPropagation(); openProject(2)">
+            Details <span>→</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- PROJECT 4 -->
+      <article class="project-card" onclick="toggleProjectCard(this)">
+        <img src="assets\networkdesign.jpg"
+             alt="Campus Network Infrastructure Design">
+
+        <div class="project-overlay">
+          <span>NETWORK ENGINEERING / NETWORK ADMINISTRATION</span>
+          <h3>Campus Network Infrastructure Design</h3>
+          <p>
+           Designed and simulated a two-campus network infrastructure with VLAN segmentation, dynamic routing, network services, and security configurations to establish reliable and secure communication between campus locations.
+          </p>
+          <button onclick="event.stopPropagation(); openProject(3)">
+            Details <span>→</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- PROJECT 5 -->
+      <article class="project-card" onclick="toggleProjectCard(this)">
+        <img src="assets\qanteenq.jpg"
+             alt="Qanteenq - Digital Canteen Ordering Appn">
+
+        <div class="project-overlay">
+          <span>MOBILE APP DEVELOPMENT / UI/UX DESIGN / SOFTWARE TESTING</span>
+          <h3>Qanteenq - Digital Canteen Ordering App</h3>
+          <p>
+           A mobile-based food ordering application designed to simplify the canteen ordering experience. Contributed to UI/UX mockup design, interface planning, and User Acceptance Testing (UAT) to evaluate application functionality and usability.
+          </p>
+          <button onclick="event.stopPropagation(); openProject(4)">
+            Details <span>→</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- PROJECT 6 -->
+      <article class="project-card" onclick="toggleProjectCard(this)">
+        <img src="assets\smart parkir.jpg"
+             alt="Smart Parking System Prototype">
+
+        <div class="project-overlay">
+          <span>MOBILE APP DEVELOPMENT / UI/UX DESIGN / SOFTWARE TESTING</span>
+          <h3>Smart Parking System Prototype</h3>
+          <p>
+           Designing the interface and prototype of a mobile-based Smart Parking app to make it easier for users to search for and monitor parking slot availability in real-time
+          </p>
+          <button onclick="event.stopPropagation(); openProject(5)">
+            Details <span>→</span>
+          </button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+  <!-- PROJECT DETAIL POPUP -->
+  <div class="project-modal" id="projectModal"
+      onclick="closeProjectOutside(event)">
+
+    <div class="project-modal-content">
+
+      <button class="modal-close"
+              onclick="closeProject()">&times;</button>
+
+      <img id="modalImage" src="" alt="Project Preview">
+
+      <div class="modal-details">
+        <span class="project-category" id="modalCategory"></span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+
+        <div class="modal-tech">
+          <strong>Technologies</strong>
+          <div id="modalTech"></div>
+        </div>
+
+        <a href="#" target="_blank" rel="noopener noreferrer"
+          id="modalVisit" class="btn btn-primary">
+          Visit Project ↗
+
+        <a href="#" target="_blank" rel="noopener noreferrer" id="modalGithub" class="btn btn-outline">
+            GitHub ↗
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+    <!-- EXPERIENCE -->
+    <section class="content-section" id="experience">
+      <div class="section-inner">
+
+        <div class="experience-header">
+          <div class="section-kicker">04 / Experience</div>
+          <h2>Experience<span>.</span></h2>
+          <p class="section-description">
+            ORGANIZATIONAL &amp; PROFESSIONAL EXPERIENCE
+          </p>
+        </div>
+
+        <div class="experience-grid">
+
+          <!-- LEFT COLUMN -->
+          <div class="experience-list">
+
+            <div class="experience-card">
+              <div class="experience-heading">
+                <h3>Creative Design Division</h3>
+                <span class="experience-date">Nov 2026 – Present</span>
+              </div>
+              <p class="experience-place">
+                Society of Renewable Energy UPN Veteran Jakarta (SRE UPNVJ)
+              </p>
+              <p class="experience-desc"></p>
+            </div>
+
+            <div class="experience-card">
+              <div class="experience-heading">
+                <h3>Google Student Ambassador</h3>
+                <span class="experience-date">Oct 2026 – Present</span>
+              </div>
+              <p class="experience-place">Google Indonesia</p>
+              <p class="experience-desc"></p>
+            </div>
+
+            <div class="experience-card">
+              <div class="experience-heading">
+                <h3>Publication and Socialization Division</h3>
+                <span class="experience-date">Aug 2026 – Present</span>
+              </div>
+              <p class="experience-place">
+                Generasi Baru Indonesia (GenBI)
+              </p>
+              <p class="experience-desc"></p>
+            </div>
+
+          </div>
+
+          <!-- RIGHT COLUMN -->
+          <div class="experience-list">
+
+            <div class="experience-card">
+              <div class="experience-heading">
+                <h3>Member of KSM Multimedia</h3>
+                <span class="experience-date">May 2026 – Aug 2026</span>
+              </div>
+              <p class="experience-place">KSM Multimedia UPNVJ</p>
+              <p class="experience-desc"></p>
+            </div>
+
+            <div class="experience-card">
+              <div class="experience-heading">
+                <h3>Laboratory Assistant</h3>
+                <span class="experience-date">Aug 2025 – Nov 2025</span>
+              </div>
+              <p class="experience-place">
+                Database Concepts &amp; Database Systems Laboratory
+              </p>
+              <p class="experience-desc"></p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="content-section contact-section" id="contact">
+      <div class="section-inner">
+
+        <div class="section-kicker">05 / Contact</div>
+
+        <div class="contact-card">
+
+          <!-- LEFT CONTENT -->
+          <div class="contact-intro">
+            <h2>Let's connect.</h2>
+
+            <p>
+              Have a project, collaboration, or opportunity in mind?
+              I'd be happy to hear from you.
+            </p>
+
+            <a class="btn btn-primary"
+              href="mailto:najwafadilah779@gmail.com">
+              Send me an email ↗
+            </a>
+          </div>
+
+          <!-- RIGHT CONTACT INFORMATION -->
+          <div class="contact-details">
+
+            <div class="contact-detail">
+              <div class="contact-symbol">✉</div>
+              <div>
+                <h3>Email</h3>
+                <a href="mailto:najwafadilah779@gmail.com">
+                  najwafadilah779@gmail.com
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-symbol">☎</div>
+              <div>
+                <h3>Phone</h3>
+                <a href="tel:+6289660077040">
+                  +62 896-6007-7040
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-symbol">⌖</div>
+              <div>
+                <h3>Location</h3>
+                <p>Jakarta Selatan, Indonesia</p>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-symbol">in</div>
+              <div>
+                <h3>LinkedIn</h3>
+                <a href="https://www.linkedin.com/in/najwafadilah"
+                  target="_blank">
+                  linkedin.com/in/najwafadilah ↗
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>© 2026 Najwa Fadilah. All rights reserved.</p>
+    </footer>
+    </main>
+    </body>
+    </html>
